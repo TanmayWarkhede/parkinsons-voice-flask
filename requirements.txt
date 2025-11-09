@@ -1,0 +1,11 @@
+Flask
+numpy
+scipy
+librosa
+soundfile
+scikit-learn
+joblib
+matplotlib
+pandas
+praat-parselmouth
+nolds

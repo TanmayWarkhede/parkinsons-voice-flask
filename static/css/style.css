@@ -1,0 +1,3 @@
+body { font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial; }
+#recStatus { font-style: italic; color: #444; }
+#resultCard pre { background: #f7f7f9; padding: 10px; }
